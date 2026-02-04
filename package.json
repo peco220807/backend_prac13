@@ -1,0 +1,13 @@
+{
+  "name": "practice-task-13",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.19.2",
+    "mongodb": "^6.3.0"
+  }
+}
